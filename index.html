@@ -7,7 +7,8 @@
 :root{color-scheme:light dark;--bg:light-dark(#fff,#0e1116);--ink:light-dark(#111,#f1f3f5);--sub:light-dark(#555b63,#a9b1ba)}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 "Zen Kaku Gothic New","Yu Gothic UI","Hiragino Sans",Meiryo,sans-serif}
-main{max-width:1200px;margin:auto;padding:clamp(24px,5vw,64px) 16px}
+:root{--pad:max(16px,min(12.5vw,(100vw - 1065px)/2),(100vw - 1200px)/2)}
+main{padding:clamp(24px,5vw,64px) var(--pad)}
 h1{font-size:clamp(28px,4.2vw,44px);line-height:1.2;margin:0 0 28px}
 nav{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px}
 a{display:block;padding:28px 24px 32px;border-radius:8px;color:#fff;text-decoration:none}
