@@ -218,5 +218,5 @@ $('#am').onchange=()=>{const o=only;pick(cur,$('#am').value);if(o){only=true;dra
 $('#q').oninput=()=>{at=hit='';draw()};$('#ch').onchange=()=>{at=hit='';draw()};
 $('#src').textContent=`条文は、${Y(D.day)}に政府のe-Gov法令検索（法令API）から取り、改正の前後の比べ方、黄色、印はこのページで加えました。`;
 law(cur);draw();map();new ResizeObserver(()=>{map();document.documentElement.style.setProperty('--bar',(getComputedStyle($('#bar')).position=='sticky'?$('#bar').offsetHeight:0)+'px')}).observe(document.body);
-document.documentElement.style.setProperty('--bar',(getComputedStyle($('#bar')).position=='sticky'?$('#bar').offsetHeight:0)+'px');const j=()=>go(decodeURIComponent(location.hash.slice(1)));addEventListener('hashchange',j);j();
+document.documentElement.style.setProperty('--bar',(getComputedStyle($('#bar')).position=='sticky'?$('#bar').offsetHeight:0)+'px');const j=()=>{const h=decodeURIComponent(location.hash.slice(1)),f=D.far[h.split('-')[0]];if(f){location.replace(f[1]+'#'+h);return}go(h)};addEventListener('hashchange',j);j();
 }</script></body></html>
